@@ -75,8 +75,8 @@
     "promise-retry": "^2.0.1",
     "request": "^2.88.0",
     "request-promise-native": "^1.0.7",
-    "sharp": "^0.28.0",
-    "tmp": "0.2.1",
+    "sharp": "^0.32.6",
+    "tmp": "0.2.4",
     "tmp-promise": "^3.0.2",
     "uuid": "^8.3.2"
   },
@@ -111,8 +111,8 @@
     "chai": "4.3.4",
     "chai-as-promised": "7.1.1",
     "chai-subset": "1.6.0",
-    "gts": "3.1.0",
-    "mocha": "9.0.1",
+    "gts": "3.1.1",
+    "mocha": "9.2.2",
     "mock-fs": "5.0.0",
     "nock": "13.1.0",
     "typescript": "4.3.4"
